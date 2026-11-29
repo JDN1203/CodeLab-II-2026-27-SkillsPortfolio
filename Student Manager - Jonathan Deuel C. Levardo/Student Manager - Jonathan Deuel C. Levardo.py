@@ -6,6 +6,14 @@ root = Tk()
 root.title('Assessment 1 Exercise 3: Student Manager - Jonathan Deuel C. Levardo')
 root.geometry('1440x1100')
 
+# REFERENCE ON HOW TO MAKE A PNG AN ICON
+# sanjeev2552 (2019). Iconphoto() Method in Tkinter | Python. [online] GeeksforGeeks
+# Available at: https://www.geeksforgeeks.org/python/iconphoto-method-in-tkinter-python/ [Accessed 29 Nov. 2026].
+
+window_icon = PhotoImage(file = 'Student Manager Icon.png')
+root.iconphoto(False, window_icon)
+
+
 # ============================= GLOBAL VARIABLES =============================
 student_frame_bg = '#ffde59'
 data_frame_bg = '#fff6d0'
@@ -43,7 +51,7 @@ with open('studentMarks.txt') as data_file:
     data_list = data_file.read().splitlines()
 
     # REFERENCE FOR CONVERTING LIST INTO A LIST OF LISTS
-    # GeeksforGeeks (2019). Python | Convert List into List of Lists. [online] 
+    # Semwal, S.D. (2019). Python | Convert List into List of Lists. [online] GeeksforGeeks
     # Available at: https://www.geeksforgeeks.org/python/python-convert-list-into-list-of-lists/ [Accessed 23 Nov. 2026].
 
     # REFERENCE FOR SPLITTING STRINGS INTO SMALLER STRINGS
@@ -132,7 +140,7 @@ student_data_for_use = {
 # Using Tkinter with Classes. (2022). [Video] Directed by Atlas. YouTube. 
 # Available at: https://www.youtube.com/watch?v=eaxPK9VIkFM [Accessed 27 Nov. 2026].
 
-# GeeksforGeeks (2019). Python Classes and Objects. [online] 
+# nikhilaggarwal3 (2019). Python Classes and Objects. [online] GeeksforGeeks 
 # Available at: https://www.geeksforgeeks.org/python/python-classes-and-objects/ [Accessed 27 Nov. 2026].
 
 # Class containing labels for all student data
@@ -240,7 +248,7 @@ def delete_Prev_Content():
 def find_Highest_Percentage_Index():
 
     # REFERENCE FOR ACCESSING ITEMS IN LISTS WITHIN DICTIONARIES
-    # GeeksforGeeks (2021). Python Accessing Items in Lists Within Dictionary. [online] 
+    # Kumar, D. (2021). Python Accessing Items in Lists Within Dictionary. [online] GeeksforGeeks 
     # Available at: https://www.geeksforgeeks.org/python/python-accessing-items-in-lists-within-dictionary/ [Accessed 26 Nov. 2026].
 
     for index, value in enumerate(student_data_for_use['overall percentage']):
@@ -294,7 +302,7 @@ def displayStudents():
     viewing_btns_frame.place(relx=0.695, rely=0.575, anchor=CENTER)
 
     # REFERENCE FOR BUTTON STYLING
-    # GeeksforGeeks (2021). How to Add a Border Color to a Button in Tkinter? [online] 
+    # greeshmanalla (2021). How to Add a Border Color to a Button in Tkinter? [online] GeeksforGeeks
     # Available at: https://www.geeksforgeeks.org/python/how-to-add-a-border-color-to-a-button-in-tkinter/ [Accessed 27 Nov. 2026].
 
     all_records_btn_frame = Frame(viewing_btns_frame, highlightthickness=1, highlightbackground='black')
@@ -457,7 +465,7 @@ def display_Lowest_Percentage():
 def calcuate_Average_Percent():
 
     # REFERENCE FOR sum()
-    # GeeksforGeeks (2018). Find Sum of Elements in List Python. [online] 
+    # Kushik, S. (2018). Find Sum of Elements in List Python. [online] GeeksforGeeks
     # Available at: https://www.geeksforgeeks.org/python/python-program-to-find-sum-of-elements-in-list/  [Accessed 27 Nov. 2026].
 
     average_value = sum(student_data_for_use['overall percentage']) / len(student_data_for_use['overall percentage'])
@@ -507,7 +515,7 @@ def display_Specific_Student(call_student):
     specific_student_frame.place(relx=0.37, rely=0.53, anchor=CENTER)
 
     # REFERENCE ON HOW TO MAKE A LABEL BOLD
-    # GeeksforGeeks (2024). How to Make a Label Bold Tkinter? [online]
+    # Gandal, G. (2024). How to Make a Label Bold Tkinter? [online] GeeksforGeeks
     # Available at: https://www.geeksforgeeks.org/python/how-to-make-a-label-bold-tkinter/ [Accessed 24 Nov. 2026].
 
     # Student Name

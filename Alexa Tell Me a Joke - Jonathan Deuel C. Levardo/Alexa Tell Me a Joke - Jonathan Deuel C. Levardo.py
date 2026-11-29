@@ -6,6 +6,13 @@ root = Tk()
 root.title('Assessment 1 Exercise 2: Alexa Tell Me a Joke - Jonathan Deuel C. Levardo')
 root.geometry('800x600')
 
+# REFERENCE ON HOW TO MAKE A PNG AN ICON
+# sanjeev2552 (2019). Iconphoto() Method in Tkinter | Python. [online] GeeksforGeeks
+# Available at: https://www.geeksforgeeks.org/python/iconphoto-method-in-tkinter-python/ [Accessed 29 Nov. 2026].
+
+window_icon = PhotoImage(file = 'Alexa Tell Me a Joke Icon.png')
+root.iconphoto(False, window_icon)
+
 # ====================================== VARIABLES ======================================
 bg_color = '#02041C'
 

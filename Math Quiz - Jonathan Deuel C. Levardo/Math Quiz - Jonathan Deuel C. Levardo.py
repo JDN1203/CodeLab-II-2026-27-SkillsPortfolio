@@ -10,6 +10,13 @@ root.geometry('1212x862')
 # For randomizer
 import random
 
+# REFERENCE ON HOW TO MAKE A PNG AN ICON
+# sanjeev2552 (2019). Iconphoto() Method in Tkinter | Python. [online] GeeksforGeeks
+# Available at: https://www.geeksforgeeks.org/python/iconphoto-method-in-tkinter-python/ [Accessed 29 Nov. 2026].
+
+window_icon = PhotoImage(file = 'Math Quiz Icon.png')
+root.iconphoto(False, window_icon)
+
 # ============================= GLOBAL VARIABLES =============================
 universal_bg_color = '#2B2B2B'
 chances = 2
@@ -25,7 +32,7 @@ math_question = StringVar()
 answer_value = StringVar()
 
 # REFERENCE FOR IntVar()
-# GeeksforGeeks (2019). Setting and Retrieving Values of Tkinter Variable Python. [online] 
+# sanjeev2552 (2019). Setting and Retrieving Values of Tkinter Variable Python. [online] GeeksforGeeks
 # Available at: https://www.geeksforgeeks.org/python/python-setting-and-retrieving-values-of-tkinter-variable/ 
 # [Accessed 20 Nov. 2026].
 # user_answer = IntVar()
@@ -174,7 +181,7 @@ def generateQuestion():
     if questions_complete.get() < 10:
         
         # REFERENCE FOR AVOIDING "UnboundLocalError Local variable"
-        # GeeksforGeeks (2024). UnboundLocalError Local variable Referenced Before Assignment in Python [online] 
+        # kmg9tpqt8rvlpr74o0f2r8la5fgj004mmp0hsy7a (2024). UnboundLocalError Local variable Referenced Before Assignment in Python [online] GeeksforGeeks
         # Available at: https://www.geeksforgeeks.org/python/unboundlocalerror-local-variable-referenced-before-assignment-in-python/ 
         # [Accessed 18 Nov. 2026].
         
